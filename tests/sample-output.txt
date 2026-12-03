@@ -1,0 +1,36 @@
+
+1. Create trip (replaces current)
+2. Add activity
+3. View itinerary and budget
+4. Exit
+Choice: Destination: Travellers: Days: 
+1. Create trip (replaces current)
+2. Add activity
+3. View itinerary and budget
+4. Exit
+Choice: Day: Activity: 1. Shared cost  2. Cost per person: Cost (INR): 
+1. Create trip (replaces current)
+2. Add activity
+3. View itinerary and budget
+4. Exit
+Choice: Day: Activity: 1. Shared cost  2. Cost per person: Cost (INR): 
+1. Create trip (replaces current)
+2. Add activity
+3. View itinerary and budget
+4. Exit
+Choice: 
+Trip: Ooty | Travellers: 4
+Day 1
+  Taxi (shared): INR 2000.00
+  Day total: INR 2000.00
+Day 2
+  Entry (per person): INR 600.00
+  Day total: INR 600.00
+Total: INR 2600.00
+Estimated per person: INR 650.00
+
+1. Create trip (replaces current)
+2. Add activity
+3. View itinerary and budget
+4. Exit
+Choice: 
